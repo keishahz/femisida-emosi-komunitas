@@ -1,0 +1,17 @@
+# data dan hasil yang memuat cuitan atau nama akun
+*.csv
+*.xlsx
+*.npz
+*.zip
+tweets-data/
+sna_v2_output/
+nlp_model_comparison/
+
+# model
+*.safetensors
+*.bin
+
+# token
+.env
+
+.ipynb_checkpoints/
